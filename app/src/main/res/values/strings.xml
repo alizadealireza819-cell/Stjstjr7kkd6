@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">اطلس رنگ</string>
+    <string name="nav_explore">گالری</string>
+    <string name="nav_studio">ترکیب‌ساز</string>
+    <string name="nav_favorites">برگزیده‌ها</string>
+    <string name="search_hint">جستجوی نام رنگ یا کد HEX…</string>
+    <string name="random_color">رنگ تصادفی</string>
+    <string name="copied_feedback">کد رنگ کپی شد</string>
+</resources>

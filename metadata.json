@@ -1,0 +1,6 @@
+{
+  "name": "اطلس رنگ",
+  "description": "گنجینه ۶۰ رنگ منتخب با کدهای HEX، RGB، HSL، بررسی کنتراست، طیف سایه و استودیو ترکیب پالت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
